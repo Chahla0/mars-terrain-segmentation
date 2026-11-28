@@ -1,0 +1,6 @@
+streamlit
+torch
+segmentation-models-pytorch
+huggingface_hub
+numpy
+pillow
