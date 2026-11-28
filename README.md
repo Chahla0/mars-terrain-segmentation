@@ -55,7 +55,7 @@ My untested hypothesis: shrinking the images from 1024x1024 to 256x256 leaves sm
 3. **Model:** U-Net with an ImageNet-pretrained ResNet34 encoder (`segmentation_models_pytorch`).
 4. **Training:** AdamW (learning rate 3e-4, cosine schedule), batch size 16, 15 epochs, mixed precision on a Colab T4 GPU. Augmentation: horizontal flip and random brightness/contrast. Loss: cross-entropy with unlabeled pixels ignored.
 5. **Evaluation:** per-class IoU and mIoU from a confusion matrix over all validation pixels, excluding unlabeled ones. The best epoch was chosen by validation mIoU.
-6. **Demo:** Streamlit app. The model weights are hosted on Hugging Face and downloaded when the app starts: https://huggingface.co/YOUR-HF-USERNAME/mars-terrain-unet
+6. **Demo:** Streamlit app. The model weights are hosted on Hugging Face and downloaded when the app starts: https://huggingface.co/chahla0/mars-terrain-unet
 
 ## Limitations
 
